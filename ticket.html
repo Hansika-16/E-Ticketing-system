@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ticket</title>
+</head>
+<body>
+
+<h2>Your Tickets 🎟️</h2>
+
+{% for b in bookings %}
+<p>
+Event: {{b[2]}} | Seats: {{b[3]}}
+<br>
+<a href="/download/{{b[0]}}">Download Ticket</a>
+</p>
+{% endfor %}
+
+<a href="/dashboard">Back</a>
+
+</body>
+</html>

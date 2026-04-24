@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Booking</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+        form {
+            background: white;
+            padding: 20px;
+            display: inline-block;
+            border-radius: 8px;
+        }
+        select, input, button {
+            padding: 10px;
+            margin: 10px;
+            width: 200px;
+        }
+        button {
+            background-color: orange;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Book Ticket</h2>
+
+<form method="post">
+
+    <select name="event" required>
+        <option value="">Select Event</option>
+        <option value="Movie">🎬 Movie</option>
+        <option value="Concert">🎵 Concert</option>
+        <option value="Cricket Match">🏏 Cricket Match</option>
+        <option value="College Fest">🎉 College Fest</option>
+    </select><br>
+
+    <input type="number" name="seats" placeholder="Seats" required><br>
+
+    <button type="submit">Proceed to Payment</button>
+
+</form>
+
+</body>
+</html>
